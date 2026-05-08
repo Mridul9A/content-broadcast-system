@@ -93,6 +93,8 @@ Open [http://localhost:3000](http://localhost:3000) to view the app.
 ---
 
 ## 🔑 Demo Credentials
+Open [https://content-broadcast-system-vert.vercel.app/auth/login](https://content-broadcast-system-vert.vercel.app/auth/login) to view the app.
+
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
